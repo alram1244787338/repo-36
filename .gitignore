@@ -7,3 +7,8 @@ __pycache__/
 *.sqlite3
 .DS_Store
 eval/
+
+# Build artifacts
+.pnpm-store
+dist
+node_modules
